@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FDF4F4"/>
+      <stop offset="55%" stop-color="#F8E8E8"/>
+      <stop offset="100%" stop-color="#EAD2CE"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EDD9AC"/>
+      <stop offset="48%" stop-color="#C5A46D"/>
+      <stop offset="100%" stop-color="#8B6B38"/>
+    </linearGradient>
+    <radialGradient id="pearl" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="70%" stop-color="#F5EFE4"/>
+      <stop offset="100%" stop-color="#D4C6B2"/>
+    </radialGradient>
+    <radialGradient id="kundan" cx="40%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="70%" stop-color="#F4EFE6"/>
+      <stop offset="100%" stop-color="#D9C398"/>
+    </radialGradient>
+    <filter id="shadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="20" stdDeviation="18" flood-color="#5B3F2E" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <circle cx="400" cy="490" r="300" fill="#FFFDF8" opacity="0.48"/>
+  <rect x="90" y="90" width="620" height="820" rx="310" fill="none" stroke="url(#gold)" stroke-width="1.3" opacity="0.5"/>
+
+  <!-- Left Jhumka -->
+  <g filter="url(#shadow)" transform="translate(275, 290)">
+    <line x1="0" y1="-150" x2="0" y2="-35" stroke="url(#gold)" stroke-width="2" opacity="0.5"/>
+    <circle cx="0" cy="0" r="46" fill="url(#gold)"/>
+    <circle cx="0" cy="0" r="33" fill="url(#kundan)"/>
+    <circle cx="0" cy="0" r="13" fill="url(#gold)"/>
+    <path d="M-24 58 L24 58 L14 110 L-14 110 Z" fill="url(#gold)"/>
+    <circle cx="0" cy="84" r="11" fill="url(#kundan)"/>
+    <path d="M-86 240 C-86 112 86 112 86 240 L102 288 L-102 288 Z" fill="url(#gold)"/>
+    <path d="M-76 238 C-76 150 76 150 76 238" fill="none" stroke="#FFFDF8" stroke-width="2.5" stroke-dasharray="10 10" opacity="0.8"/>
+    <circle cx="-48" cy="212" r="9" fill="url(#kundan)"/>
+    <circle cx="0" cy="200" r="11" fill="url(#kundan)"/>
+    <circle cx="48" cy="212" r="9" fill="url(#kundan)"/>
+    <g fill="url(#pearl)">
+      <circle cx="-84" cy="306" r="10"/>
+      <circle cx="-56" cy="316" r="11"/>
+      <circle cx="-28" cy="324" r="11.5"/>
+      <circle cx="0" cy="328" r="13"/>
+      <circle cx="28" cy="324" r="11.5"/>
+      <circle cx="56" cy="316" r="11"/>
+      <circle cx="84" cy="306" r="10"/>
+    </g>
+  </g>
+
+  <!-- Right Jhumka -->
+  <g filter="url(#shadow)" transform="translate(525, 340)">
+    <line x1="0" y1="-200" x2="0" y2="-35" stroke="url(#gold)" stroke-width="2" opacity="0.5"/>
+    <circle cx="0" cy="0" r="46" fill="url(#gold)"/>
+    <circle cx="0" cy="0" r="33" fill="url(#kundan)"/>
+    <circle cx="0" cy="0" r="13" fill="url(#gold)"/>
+    <path d="M-24 58 L24 58 L14 110 L-14 110 Z" fill="url(#gold)"/>
+    <circle cx="0" cy="84" r="11" fill="url(#kundan)"/>
+    <path d="M-86 240 C-86 112 86 112 86 240 L102 288 L-102 288 Z" fill="url(#gold)"/>
+    <path d="M-76 238 C-76 150 76 150 76 238" fill="none" stroke="#FFFDF8" stroke-width="2.5" stroke-dasharray="10 10" opacity="0.8"/>
+    <circle cx="-48" cy="212" r="9" fill="url(#kundan)"/>
+    <circle cx="0" cy="200" r="11" fill="url(#kundan)"/>
+    <circle cx="48" cy="212" r="9" fill="url(#kundan)"/>
+    <g fill="url(#pearl)">
+      <circle cx="-84" cy="306" r="10"/>
+      <circle cx="-56" cy="316" r="11"/>
+      <circle cx="-28" cy="324" r="11.5"/>
+      <circle cx="0" cy="328" r="13"/>
+      <circle cx="28" cy="324" r="11.5"/>
+      <circle cx="56" cy="316" r="11"/>
+      <circle cx="84" cy="306" r="10"/>
+    </g>
+  </g>
+</svg>

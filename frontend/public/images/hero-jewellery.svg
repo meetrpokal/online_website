@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 810" width="1440" height="810">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFDF8"/>
+      <stop offset="52%" stop-color="#F8E8E8"/>
+      <stop offset="100%" stop-color="#EED8CF"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="72%" cy="46%" r="48%">
+      <stop offset="0%" stop-color="#FFFDF8" stop-opacity="0.95"/>
+      <stop offset="60%" stop-color="#F8E8E8" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#EED8CF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E8D2A4"/>
+      <stop offset="45%" stop-color="#C5A46D"/>
+      <stop offset="100%" stop-color="#8F6F3A"/>
+    </linearGradient>
+    <radialGradient id="pearl" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="65%" stop-color="#F7F1E5"/>
+      <stop offset="100%" stop-color="#DDD0BC"/>
+    </radialGradient>
+    <radialGradient id="kundan" cx="40%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="70%" stop-color="#F4EFE6"/>
+      <stop offset="100%" stop-color="#D7C39A"/>
+    </radialGradient>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#6F5135" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+
+  <rect width="1440" height="810" fill="url(#bg)"/>
+  <ellipse cx="1040" cy="390" rx="520" ry="380" fill="url(#glow)"/>
+
+  <!-- Silk drape arcs -->
+  <path d="M520 810 C700 620 960 540 1440 460 L1440 810 Z" fill="#F2DADA" opacity="0.55"/>
+  <path d="M620 0 C820 180 1120 260 1440 240 L1440 0 Z" fill="#FFFDF8" opacity="0.45"/>
+
+  <!-- Arch frame behind jewellery -->
+  <path d="M770 720 L770 290 C770 155 885 75 1030 75 C1175 75 1290 155 1290 290 L1290 720" fill="none" stroke="url(#gold)" stroke-width="1.6" opacity="0.55"/>
+  <path d="M792 720 L792 296 C792 174 898 98 1030 98 C1162 98 1268 174 1268 296 L1268 720" fill="#FFFDF8" fill-opacity="0.38" stroke="#C5A46D" stroke-width="0.8" opacity="0.5"/>
+
+  <!-- Kundan Choker Necklace -->
+  <g filter="url(#softShadow)">
+    <!-- Outer gold arc -->
+    <path d="M845 250 C855 415 935 495 1030 495 C1125 495 1205 415 1215 250" fill="none" stroke="url(#gold)" stroke-width="26" stroke-linecap="round"/>
+    <path d="M845 250 C855 415 935 495 1030 495 C1125 495 1205 415 1215 250" fill="none" stroke="#FFFDF8" stroke-width="2" stroke-dasharray="14 14" opacity="0.7"/>
+
+    <!-- Center royal pendant -->
+    <circle cx="1030" cy="500" r="44" fill="url(#gold)"/>
+    <circle cx="1030" cy="500" r="34" fill="url(#kundan)"/>
+    <path d="M1030 472 L1046 500 L1030 528 L1014 500 Z" fill="none" stroke="#C5A46D" stroke-width="2"/>
+    <circle cx="1030" cy="500" r="8" fill="url(#gold)"/>
+
+    <!-- Pearl fringe drops under choker -->
+    <g fill="url(#pearl)">
+      <circle cx="910" cy="462" r="7"/>
+      <circle cx="940" cy="488" r="8"/>
+      <circle cx="972" cy="510" r="8.5"/>
+      <circle cx="1002" cy="552" r="8"/>
+      <circle cx="1030" cy="566" r="11"/>
+      <circle cx="1058" cy="552" r="8"/>
+      <circle cx="1088" cy="510" r="8.5"/>
+      <circle cx="1120" cy="488" r="8"/>
+      <circle cx="1150" cy="462" r="7"/>
+    </g>
+
+    <!-- Kundan stones along choker -->
+    <g>
+      <circle cx="857" cy="312" r="9" fill="url(#kundan)" stroke="#A6844C" stroke-width="1.5"/>
+      <circle cx="876" cy="364" r="10" fill="url(#kundan)" stroke="#A6844C" stroke-width="1.5"/>
+      <circle cx="908" cy="410" r="11" fill="url(#kundan)" stroke="#A6844C" stroke-width="1.5"/>
+      <circle cx="952" cy="448" r="12" fill="url(#kundan)" stroke="#A6844C" stroke-width="1.5"/>
+      <circle cx="1108" cy="448" r="12" fill="url(#kundan)" stroke="#A6844C" stroke-width="1.5"/>
+      <circle cx="1152" cy="410" r="11" fill="url(#kundan)" stroke="#A6844C" stroke-width="1.5"/>
+      <circle cx="1184" cy="364" r="10" fill="url(#kundan)" stroke="#A6844C" stroke-width="1.5"/>
+      <circle cx="1203" cy="312" r="9" fill="url(#kundan)" stroke="#A6844C" stroke-width="1.5"/>
+    </g>
+
+    <!-- Dori silk cords -->
+    <path d="M845 250 C815 170 865 110 925 85" fill="none" stroke="url(#gold)" stroke-width="3" opacity="0.7"/>
+    <path d="M1215 250 C1245 170 1195 110 1135 85" fill="none" stroke="url(#gold)" stroke-width="3" opacity="0.7"/>
+  </g>
+
+  <!-- Matching Jhumkas -->
+  <g filter="url(#softShadow)" transform="translate(825, 520)">
+    <circle cx="0" cy="0" r="16" fill="url(#gold)"/>
+    <circle cx="0" cy="0" r="10" fill="url(#kundan)"/>
+    <path d="M-24 44 C-24 22 24 22 24 44 L30 62 L-30 62 Z" fill="url(#gold)"/>
+    <circle cx="-22" cy="70" r="5" fill="url(#pearl)"/>
+    <circle cx="-11" cy="74" r="5.5" fill="url(#pearl)"/>
+    <circle cx="0" cy="76" r="6" fill="url(#pearl)"/>
+    <circle cx="11" cy="74" r="5.5" fill="url(#pearl)"/>
+    <circle cx="22" cy="70" r="5" fill="url(#pearl)"/>
+  </g>
+  <g filter="url(#softShadow)" transform="translate(1235, 520)">
+    <circle cx="0" cy="0" r="16" fill="url(#gold)"/>
+    <circle cx="0" cy="0" r="10" fill="url(#kundan)"/>
+    <path d="M-24 44 C-24 22 24 22 24 44 L30 62 L-30 62 Z" fill="url(#gold)"/>
+    <circle cx="-22" cy="70" r="5" fill="url(#pearl)"/>
+    <circle cx="-11" cy="74" r="5.5" fill="url(#pearl)"/>
+    <circle cx="0" cy="76" r="6" fill="url(#pearl)"/>
+    <circle cx="11" cy="74" r="5.5" fill="url(#pearl)"/>
+    <circle cx="22" cy="70" r="5" fill="url(#pearl)"/>
+  </g>
+
+  <!-- Subtle sparkles -->
+  <g fill="#C5A46D" opacity="0.65">
+    <path d="M740 190 L744 202 L756 206 L744 210 L740 222 L736 210 L724 206 L736 202 Z"/>
+    <path d="M1330 285 L1333 294 L1342 297 L1333 300 L1330 309 L1327 300 L1318 297 L1327 294 Z"/>
+    <path d="M1140 650 L1143 659 L1152 662 L1143 665 L1140 674 L1137 665 L1128 662 L1137 659 Z"/>
+  </g>
+</svg>

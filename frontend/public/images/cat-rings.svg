@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FBF2F2"/>
+      <stop offset="55%" stop-color="#F8E8E8"/>
+      <stop offset="100%" stop-color="#EBD5D2"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F0DEB5"/>
+      <stop offset="50%" stop-color="#C5A46D"/>
+      <stop offset="100%" stop-color="#8B6B38"/>
+    </linearGradient>
+    <radialGradient id="kundan" cx="38%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="65%" stop-color="#F4EFE6"/>
+      <stop offset="100%" stop-color="#D7C39A"/>
+    </radialGradient>
+    <radialGradient id="pearl" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="70%" stop-color="#F7F1E5"/>
+      <stop offset="100%" stop-color="#D2C4AF"/>
+    </radialGradient>
+    <filter id="shadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="22" stdDeviation="20" flood-color="#5B3F2E" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <circle cx="400" cy="500" r="290" fill="#FFFDF8" opacity="0.5"/>
+  <rect x="85" y="85" width="630" height="830" rx="315" fill="none" stroke="url(#gold)" stroke-width="1.2" opacity="0.45"/>
+
+  <!-- Statement Cocktail Ring -->
+  <g filter="url(#shadow)" transform="translate(400, 500)">
+    <!-- Ring band behind -->
+    <ellipse cx="0" cy="115" rx="145" ry="95" fill="none" stroke="url(#gold)" stroke-width="26"/>
+
+    <!-- Pearl halo -->
+    <g fill="url(#pearl)" stroke="#D9C7A7" stroke-width="1">
+      <circle cx="0" cy="-148" r="22"/>
+      <circle cx="64" cy="-134" r="20"/>
+      <circle cx="114" cy="-94" r="20"/>
+      <circle cx="138" cy="-34" r="20"/>
+      <circle cx="128" cy="30" r="20"/>
+      <circle cx="86" cy="82" r="20"/>
+      <circle cx="24" cy="108" r="20"/>
+      <circle cx="-42" cy="104" r="20"/>
+      <circle cx="-98" cy="70" r="20"/>
+      <circle cx="-132" cy="14" r="20"/>
+      <circle cx="-132" cy="-50" r="20"/>
+      <circle cx="-96" cy="-106" r="20"/>
+      <circle cx="-44" cy="-140" r="20"/>
+    </g>
+
+    <!-- Gold bezel -->
+    <circle cx="0" cy="-20" r="120" fill="url(#gold)"/>
+    <circle cx="0" cy="-20" r="92" fill="url(#kundan)"/>
+    <!-- Facets -->
+    <path d="M0 -112 L64 -20 L0 72 L-64 -20 Z" fill="none" stroke="#C5A46D" stroke-width="2" opacity="0.65"/>
+    <path d="M-92 -20 L92 -20" stroke="#FFFDF8" stroke-width="2" opacity="0.8"/>
+    <path d="M-50 -62 L-10 -22" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" opacity="0.8"/>
+  </g>
+</svg>

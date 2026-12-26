@@ -1,0 +1,56 @@
+services:
+  - type: web
+    name: artificial-jewellery-api
+    runtime: node
+    rootDir: backend
+    plan: free
+    buildCommand: npm ci
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 10000
+      - key: CLIENT_URL
+        sync: false
+      - key: MONGODB_URI
+        sync: false
+      - key: JWT_SECRET
+        sync: false
+      - key: JWT_EXPIRES_IN
+        value: 7d
+      - key: JWT_REMEMBER_EXPIRES_IN
+        value: 30d
+      - key: CLOUDINARY_CLOUD_NAME
+        sync: false
+      - key: CLOUDINARY_API_KEY
+        sync: false
+      - key: CLOUDINARY_API_SECRET
+        sync: false
+      - key: RAZORPAY_KEY_ID
+        sync: false
+      - key: RAZORPAY_KEY_SECRET
+        sync: false
+      - key: RAZORPAY_WEBHOOK_SECRET
+        sync: false
+      - key: SHIPROCKET_EMAIL
+        sync: false
+      - key: SHIPROCKET_PASSWORD
+        sync: false
+      - key: SHIPROCKET_API_BASE_URL
+        value: https://apiv2.shiprocket.in/v1/external
+      - key: SHIPROCKET_PICKUP_LOCATION
+        sync: false
+      - key: SHIPROCKET_PICKUP_PINCODE
+        sync: false
+      - key: SHIPROCKET_PACKAGE_LENGTH_CM
+        sync: false
+      - key: SHIPROCKET_PACKAGE_BREADTH_CM
+        sync: false
+      - key: SHIPROCKET_PACKAGE_HEIGHT_CM
+        sync: false
+      - key: SHIPROCKET_PACKAGE_WEIGHT_KG
+        sync: false
+      - key: SHIPROCKET_WEBHOOK_TOKEN
+        sync: false

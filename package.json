@@ -1,0 +1,14 @@
+{
+  "name": "artificial-jewellery-store",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Artificial Jewellery E-Commerce Website (MERN Stack)",
+  "scripts": {
+    "dev:frontend": "npm --prefix frontend run dev",
+    "dev:backend": "npm --prefix backend run dev",
+    "build:frontend": "npm --prefix frontend run build",
+    "preview:frontend": "npm --prefix frontend run preview",
+    "start:backend": "npm --prefix backend run start",
+    "install:all": "npm --prefix backend install && npm --prefix frontend install"
+  }
+}

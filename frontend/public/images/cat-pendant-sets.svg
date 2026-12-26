@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FDF7F4"/>
+      <stop offset="56%" stop-color="#F8E8E8"/>
+      <stop offset="100%" stop-color="#ECDDD0"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F1DFB6"/>
+      <stop offset="48%" stop-color="#C5A46D"/>
+      <stop offset="100%" stop-color="#8A6936"/>
+    </linearGradient>
+    <radialGradient id="pearl" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="70%" stop-color="#F6EFE3"/>
+      <stop offset="100%" stop-color="#D2C4AE"/>
+    </radialGradient>
+    <radialGradient id="stone" cx="38%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="68%" stop-color="#F4EEE3"/>
+      <stop offset="100%" stop-color="#D7C39A"/>
+    </radialGradient>
+    <filter id="shadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="20" stdDeviation="18" flood-color="#5B3F2E" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <ellipse cx="400" cy="490" rx="295" ry="320" fill="#FFFDF8" opacity="0.52"/>
+  <rect x="85" y="85" width="630" height="830" rx="315" fill="none" stroke="url(#gold)" stroke-width="1.2" opacity="0.45"/>
+
+  <g filter="url(#shadow)">
+    <!-- Fine Chain -->
+    <path d="M210 110 C250 380 325 495 400 495 C475 495 550 380 590 110" fill="none" stroke="url(#gold)" stroke-width="9"/>
+    <path d="M210 110 C250 380 325 495 400 495 C475 495 550 380 590 110" fill="none" stroke="#FFFDF8" stroke-width="1.8" stroke-dasharray="6 10" opacity="0.8"/>
+
+    <!-- Teardrop Pendant -->
+    <path d="M400 495 C445 555 480 615 480 660 C480 710 444 748 400 748 C356 748 320 710 320 660 C320 615 355 555 400 495 Z" fill="url(#gold)"/>
+    <path d="M400 526 C432 572 454 618 454 654 C454 689 430 716 400 716 C370 716 346 689 346 654 C346 618 368 572 400 526 Z" fill="url(#stone)"/>
+    <path d="M400 582 L422 645 L400 688 L378 645 Z" fill="none" stroke="#C5A46D" stroke-width="2.5"/>
+    <circle cx="400" cy="770" r="16" fill="url(#pearl)"/>
+
+    <!-- Matching Drop Studs -->
+    <g transform="translate(225, 625)">
+      <circle cx="0" cy="0" r="24" fill="url(#gold)"/>
+      <circle cx="0" cy="0" r="15" fill="url(#stone)"/>
+      <circle cx="0" cy="36" r="10" fill="url(#pearl)"/>
+    </g>
+    <g transform="translate(575, 625)">
+      <circle cx="0" cy="0" r="24" fill="url(#gold)"/>
+      <circle cx="0" cy="0" r="15" fill="url(#stone)"/>
+      <circle cx="0" cy="36" r="10" fill="url(#pearl)"/>
+    </g>
+  </g>
+</svg>

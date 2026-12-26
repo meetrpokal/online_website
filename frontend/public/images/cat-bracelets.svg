@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFDF8"/>
+      <stop offset="52%" stop-color="#F8E8E8"/>
+      <stop offset="100%" stop-color="#E9D6CA"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F1DFB6"/>
+      <stop offset="48%" stop-color="#C5A46D"/>
+      <stop offset="100%" stop-color="#8A6936"/>
+    </linearGradient>
+    <radialGradient id="pearl" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="70%" stop-color="#F6EFE3"/>
+      <stop offset="100%" stop-color="#D2C4AE"/>
+    </radialGradient>
+    <filter id="shadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#5B3F2E" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <circle cx="400" cy="500" r="295" fill="#FFFDF8" opacity="0.5"/>
+  <rect x="85" y="85" width="630" height="830" rx="315" fill="none" stroke="url(#gold)" stroke-width="1.2" opacity="0.45"/>
+
+  <!-- Delicate Charm Bracelet -->
+  <g filter="url(#shadow)" transform="translate(400, 500)">
+    <ellipse cx="0" cy="0" rx="220" ry="185" fill="none" stroke="url(#gold)" stroke-width="14" stroke-dasharray="16 8"/>
+    <ellipse cx="0" cy="-24" rx="188" ry="145" fill="none" stroke="url(#gold)" stroke-width="20"/>
+    <!-- Central floral links -->
+    <g>
+      <circle cx="-110" cy="100" r="24" fill="url(#gold)"/>
+      <circle cx="-110" cy="100" r="14" fill="url(#pearl)"/>
+      <circle cx="-40" cy="118" r="28" fill="url(#gold)"/>
+      <circle cx="-40" cy="118" r="17" fill="url(#pearl)"/>
+      <circle cx="40" cy="118" r="28" fill="url(#gold)"/>
+      <circle cx="40" cy="118" r="17" fill="url(#pearl)"/>
+      <circle cx="110" cy="100" r="24" fill="url(#gold)"/>
+      <circle cx="110" cy="100" r="14" fill="url(#pearl)"/>
+    </g>
+    <!-- Hanging pearl charms -->
+    <g fill="url(#pearl)">
+      <line x1="-150" y1="120" x2="-150" y2="162" stroke="url(#gold)" stroke-width="3"/>
+      <circle cx="-150" cy="172" r="11"/>
+      <line x1="0" y1="184" x2="0" y2="228" stroke="url(#gold)" stroke-width="3"/>
+      <circle cx="0" cy="240" r="14"/>
+      <line x1="150" y1="120" x2="150" y2="162" stroke="url(#gold)" stroke-width="3"/>
+      <circle cx="150" cy="172" r="11"/>
+    </g>
+  </g>
+</svg>
