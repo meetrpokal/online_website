@@ -35,21 +35,30 @@ export const STORE_POLICY = {
   ],
   serviceability: {
     allowedStates: ['gujarat'],
-    // Configurable 3-digit Gujarat postal prefixes (do not assume every Gujarat PIN code is serviceable)
+    // Configurable 3-digit Gujarat postal prefixes (assigned Gujarat India Post ranges)
     serviceablePrefixes: [
-      '360', // Rajkot
-      '361', // Jamnagar
-      '362', // Junagadh
+      '360', // Rajkot / Porbandar
+      '361', // Jamnagar / Devbhumi Dwarka
+      '362', // Junagadh / Gir Somnath
       '363', // Surendranagar / Morbi
-      '364', // Bhavnagar
+      '364', // Bhavnagar / Botad
+      '365', // Amreli
+      '370', // Kutch (Bhuj / Gandhidham)
       '380', // Ahmedabad
       '382', // Gandhinagar / Ahmedabad rural
-      '384', // Mehsana
+      '383', // Sabarkantha / Aravalli
+      '384', // Mehsana / Patan
+      '385', // Banaskantha (Palanpur)
+      '387', // Kheda (Nadiad)
       '388', // Anand
+      '389', // Panchmahal / Dahod / Mahisagar
       '390', // Vadodara
+      '391', // Vadodara rural / Chhota Udepur
       '392', // Bharuch
+      '393', // Narmada / Bharuch
+      '394', // Surat rural / Tapi / Dang
       '395', // Surat
-      '396', // Navsari / Valsad
+      '396', // Navsari / Valsad / Vapi
     ],
     // Optional exact overrides for PINs excluded or specifically enabled
     blockedPincodes: [],
