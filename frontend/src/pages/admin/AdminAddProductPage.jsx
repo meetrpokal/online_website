@@ -60,6 +60,7 @@ function AdminAddProductPage() {
   const [uploading, setUploading] = useState(false);
   const [loading, setLoading] = useState(isEdit);
   const [saving, setSaving] = useState(false);
+  const [slugTouched, setSlugTouched] = useState(isEdit);
   const [feedback, setFeedback] = useState({ type: '', message: '' });
 
   useEffect(() => {
@@ -216,7 +217,7 @@ function AdminAddProductPage() {
                 onChange={(e) => {
                   const v = e.target.value;
                   update('name', v);
-                  if (!isEdit && !form.slug) {
+                  if (!isEdit && !slugTouched) {
                     update(
                       'slug',
                       v
@@ -238,7 +239,10 @@ function AdminAddProductPage() {
                 type="text"
                 required
                 value={form.slug}
-                onChange={(e) => update('slug', e.target.value)}
+                onChange={(e) => {
+                  setSlugTouched(true);
+                  update('slug', e.target.value);
+                }}
                 className="w-full rounded-xl border border-stone-300 bg-stone-50 px-4 py-2.5 font-mono text-xs focus:border-gold focus:outline-none"
               />
             </div>

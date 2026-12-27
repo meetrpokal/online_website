@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom';
 import { Heart, ShoppingBag } from 'lucide-react';
 import { formatINR } from '../data/catalog.js';
 import { useStore } from '../context/StoreContext.jsx';
+import { getProductImage, handleImageError } from '../utils/productImage.js';
 
 function ProductCard({ product }) {
   const { addToCart, toggleWishlist, wishlist } = useStore();
@@ -19,7 +20,8 @@ function ProductCard({ product }) {
       <div className="relative aspect-[4/5] shrink-0 overflow-hidden bg-blush/40">
         <Link to={productUrl} className="block h-full w-full">
           <img
-            src={product.image}
+            src={getProductImage(product)}
+            onError={handleImageError(product.category)}
             alt={product.name}
             loading="lazy"
             decoding="async"

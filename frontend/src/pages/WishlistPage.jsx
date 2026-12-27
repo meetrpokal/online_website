@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom';
 import { ArrowRight, ChevronRight, Heart, ShoppingBag, Trash2 } from 'lucide-react';
 import { useStore } from '../context/StoreContext.jsx';
 import { formatINR } from '../data/catalog.js';
+import { getProductImage, handleImageError } from '../utils/productImage.js';
 
 function WishlistPage() {
   const { wishlistItems, wishlistCount, removeFromWishlist, moveWishlistToCart } = useStore();
@@ -67,7 +68,8 @@ function WishlistPage() {
                 <div className="relative aspect-[4/5] shrink-0 overflow-hidden bg-blush/40">
                   <Link to={productUrl} className="block h-full w-full">
                     <img
-                      src={product.image}
+                      src={getProductImage(product)}
+                      onError={handleImageError(product.category)}
                       alt={product.name}
                       loading="lazy"
                       className={`h-full w-full object-cover ${

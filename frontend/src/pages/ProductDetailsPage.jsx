@@ -20,6 +20,7 @@ import {
 import { useStore } from '../context/StoreContext.jsx';
 import ProductCard from '../components/ProductCard.jsx';
 import SectionHeading from '../components/SectionHeading.jsx';
+import { getProductImage, handleImageError } from '../utils/productImage.js';
 
 function ProductDetailsPage() {
   const { id } = useParams();
@@ -141,7 +142,8 @@ function ProductDetailsPage() {
         <div className="lg:col-span-6">
           <div className="overflow-hidden rounded-3xl border border-border bg-blush/35">
             <img
-              src={gallery[selectedImage] || product.image}
+              src={gallery[selectedImage] || getProductImage(product)}
+              onError={handleImageError(product.category)}
               alt={product.name}
               className="aspect-[4/5] w-full object-cover"
             />
@@ -163,6 +165,7 @@ function ProductDetailsPage() {
                 >
                   <img
                     src={img}
+                    onError={handleImageError(product.category)}
                     alt={`${product.name} thumbnail ${i + 1}`}
                     loading="lazy"
                     className="aspect-square w-full object-cover"

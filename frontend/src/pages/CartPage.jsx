@@ -16,6 +16,7 @@ import { useStore } from '../context/StoreContext.jsx';
 import { formatINR } from '../data/catalog.js';
 import { STORE_CONFIG } from '../data/storeConfig.js';
 import { calculateCartSummary } from '../utils/cartStorage.js';
+import { getProductImage, handleImageError } from '../utils/productImage.js';
 
 function CartPage() {
   const {
@@ -155,7 +156,8 @@ function CartPage() {
                     className="h-28 w-24 shrink-0 overflow-hidden rounded-xl bg-blush/35"
                   >
                     <img
-                      src={item.image}
+                      src={getProductImage(item)}
+                      onError={handleImageError(item.category)}
                       alt={item.name}
                       loading="lazy"
                       className="h-full w-full object-cover"
