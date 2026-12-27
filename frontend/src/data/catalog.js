@@ -1,12 +1,13 @@
-import heroImg from '../assets/hero-jewellery.svg';
-import earringsImg from '../assets/cat-earrings.svg';
-import necklacesImg from '../assets/cat-necklaces.svg';
-import banglesImg from '../assets/cat-bangles.svg';
-import ringsImg from '../assets/cat-rings.svg';
-import braceletsImg from '../assets/cat-bracelets.svg';
-import pendantSetsImg from '../assets/cat-pendant-sets.svg';
-import collectionImg from '../assets/promo-collection.svg';
 import { SAMPLE_PRODUCTS } from './products.js';
+
+const heroImg = 'https://images.unsplash.com/photo-1601121141461-9d6647bca1ed?auto=format&fit=crop&w=1400&q=82';
+const earringsImg = 'https://images.unsplash.com/photo-1617038260897-41a1f14a8ca0?auto=format&fit=crop&w=900&q=82';
+const necklacesImg = 'https://images.unsplash.com/photo-1601121141461-9d6647bca1ed?auto=format&fit=crop&w=900&q=82';
+const banglesImg = 'https://images.unsplash.com/photo-1758995116383-f51775896add?auto=format&fit=crop&w=900&q=82';
+const ringsImg = 'https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=900&q=82';
+const braceletsImg = 'https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&w=900&q=82';
+const pendantSetsImg = 'https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=900&q=82';
+const collectionImg = 'https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=1200&q=82';
 
 export const PRODUCTS = SAMPLE_PRODUCTS;
 

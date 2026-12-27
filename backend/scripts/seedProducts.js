@@ -23,7 +23,11 @@ const SEED_PRODUCTS = [
     weight: '22 g (pair)',
     occasion: 'Weddings, Sangeet & Festive Wear',
     keywords: ['jhumka', 'earrings', 'kundan', 'pearl', 'bridal', 'festive', 'traditional'],
-    images: ['/images/cat-earrings.svg', '/images/hero-jewellery.svg', '/images/promo-collection.svg'],
+    images: [
+      'https://images.unsplash.com/photo-1617038260897-41a1f14a8ca0?auto=format&fit=crop&w=900&q=82',
+      'https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=900&q=82',
+      'https://images.unsplash.com/photo-1601121141461-9d6647bca1ed?auto=format&fit=crop&w=1400&q=82',
+    ],
     description:
       'Classic bell-shaped jhumkas accented with decorative kundan stones and faux pearl drops, paired with push-back closures.',
   },
@@ -46,7 +50,10 @@ const SEED_PRODUCTS = [
     weight: '68 g (set with earrings)',
     occasion: 'Bridal, Reception & Grand Celebrations',
     keywords: ['choker', 'necklace', 'bridal', 'kundan', 'wedding', 'set', 'polki'],
-    images: ['/images/hero-jewellery.svg', '/images/cat-necklaces.svg', '/images/promo-collection.svg'],
+    images: [
+      'https://images.unsplash.com/photo-1601121141461-9d6647bca1ed?auto=format&fit=crop&w=1400&q=82',
+      'https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=900&q=82',
+    ],
     description:
       'Ornate choker necklace set with matching earrings and an adjustable braided thread tie for flexible neckline fit.',
   },
@@ -68,7 +75,10 @@ const SEED_PRODUCTS = [
     weight: '54 g (pair)',
     occasion: 'Festive Pooja, Mehndi & Bridal Styling',
     keywords: ['bangles', 'kada', 'pearl', 'kundan', 'wristwear', 'stack'],
-    images: ['/images/cat-bangles.svg', '/images/promo-collection.svg', '/images/hero-jewellery.svg'],
+    images: [
+      'https://images.unsplash.com/photo-1758995116383-f51775896add?auto=format&fit=crop&w=900&q=82',
+      'https://images.unsplash.com/photo-1770399821052-78e8244290d3?auto=format&fit=crop&w=900&q=82',
+    ],
     description:
       'Structured openable kada pair framed with beaded pearl borders, designed to wear solo or stacked with bangles.',
   },
@@ -90,7 +100,10 @@ const SEED_PRODUCTS = [
     weight: '11 g',
     occasion: 'Evening Gatherings & Festive Gifting',
     keywords: ['ring', 'cocktail', 'adjustable', 'polki', 'pearl', 'statement'],
-    images: ['/images/cat-rings.svg', '/images/cat-earrings.svg', '/images/hero-jewellery.svg'],
+    images: [
+      'https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=900&q=82',
+      'https://images.unsplash.com/photo-1587593692659-38c32c496642?auto=format&fit=crop&w=900&q=82',
+    ],
     description:
       'Statement ring centered with a faceted glass stone and pearl-style border on an open adjustable band.',
   },
@@ -112,7 +125,10 @@ const SEED_PRODUCTS = [
     weight: '74 g (set)',
     occasion: 'Traditional Sarees, Festivals & Weddings',
     keywords: ['temple', 'coin', 'haar', 'necklace', 'antique', 'south indian', 'saree'],
-    images: ['/images/cat-necklaces.svg', '/images/hero-jewellery.svg', '/images/promo-collection.svg'],
+    images: [
+      'https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=900&q=82',
+      'https://images.unsplash.com/photo-1601121141461-9d6647bca1ed?auto=format&fit=crop&w=900&q=82',
+    ],
     description:
       'Layered necklace set inspired by traditional South Indian motifs, accompanied by matching drop studs.',
   },
@@ -134,7 +150,10 @@ const SEED_PRODUCTS = [
     weight: '16 g',
     occasion: 'Brunches, Daily Festive & Gifting',
     keywords: ['bracelet', 'charm', 'pearl', 'chain', 'minimal', 'gift'],
-    images: ['/images/cat-bracelets.svg', '/images/cat-bangles.svg'],
+    images: [
+      'https://images.unsplash.com/photo-1602173574767-37ac01994b2a?auto=format&fit=crop&w=900&q=82',
+      'https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&w=900&q=82',
+    ],
     description:
       'Slender gold-toned link bracelet accented with dainty pearl charms and an adjustable lobster clasp extension.',
   },
@@ -156,7 +175,10 @@ const SEED_PRODUCTS = [
     weight: '24 g (set with studs)',
     occasion: 'Office Festive, Family Dinners & Gifting',
     keywords: ['pendant', 'teardrop', 'chain', 'set', 'studs', 'office', 'minimal'],
-    images: ['/images/cat-pendant-sets.svg', '/images/cat-necklaces.svg'],
+    images: [
+      'https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=900&q=82',
+      'https://images.unsplash.com/photo-1599643477877-530eb83abc8e?auto=format&fit=crop&w=900&q=82',
+    ],
     description:
       'Graceful teardrop pendant suspended on a delicate chain, matched with coordinated drop earrings.',
   },
@@ -178,7 +200,10 @@ const SEED_PRODUCTS = [
     weight: '19 g (pair)',
     occasion: 'Haldi, Reception & Diwali Celebrations',
     keywords: ['chandbali', 'earrings', 'pearl', 'drops', 'haldi', 'diwali', 'festive'],
-    images: ['/images/cat-earrings.svg', '/images/promo-collection.svg'],
+    images: [
+      'https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=900&q=82',
+      'https://images.unsplash.com/photo-1617038260897-41a1f14a8ca0?auto=format&fit=crop&w=900&q=82',
+    ],
     description:
       'Crescent earrings lined with cluster pearl drops designed to complement lehengas, kurtas, and sarees.',
   },
@@ -199,7 +224,10 @@ const SEED_PRODUCTS = [
     weight: '92 g (set of 8)',
     occasion: 'Weddings & Festive Occasions',
     keywords: ['bangles', 'stack', 'set of 8', 'bridal', 'chooda', 'festive'],
-    images: ['/images/cat-bangles.svg', '/images/hero-jewellery.svg'],
+    images: [
+      'https://images.unsplash.com/photo-1770399821052-78e8244290d3?auto=format&fit=crop&w=900&q=82',
+      'https://images.unsplash.com/photo-1758995116383-f51775896add?auto=format&fit=crop&w=900&q=82',
+    ],
     description:
       'Coordinated eight-piece bangle set combining slim plain bands with intricately detailed border kadas.',
   },
@@ -220,7 +248,10 @@ const SEED_PRODUCTS = [
     weight: '9 g',
     occasion: 'Day Wear, Brunch & Festive Gifting',
     keywords: ['ring', 'floral', 'adjustable', 'minimal', 'everyday', 'gift'],
-    images: ['/images/cat-rings.svg', '/images/promo-collection.svg'],
+    images: [
+      'https://images.unsplash.com/photo-1587593692659-38c32c496642?auto=format&fit=crop&w=900&q=82',
+      'https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=900&q=82',
+    ],
     description:
       'Compact floral cluster ring featuring a smooth adjustable inner band suitable for versatile finger sizing.',
   },
@@ -241,7 +272,10 @@ const SEED_PRODUCTS = [
     weight: '28 g',
     occasion: 'Cocktail Evenings & Indo-Western Wear',
     keywords: ['bracelet', 'cuff', 'openable', 'stone', 'party', 'western'],
-    images: ['/images/cat-bracelets.svg', '/images/cat-rings.svg'],
+    images: [
+      'https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&w=900&q=82',
+      'https://images.unsplash.com/photo-1602173574767-37ac01994b2a?auto=format&fit=crop&w=900&q=82',
+    ],
     description:
       'Minimal openable cuff finished with delicate stone clusters for effortless layering beside watches.',
   },
@@ -262,7 +296,10 @@ const SEED_PRODUCTS = [
     weight: '38 g (set)',
     occasion: 'Engagements, Pooja & Festive Dinners',
     keywords: ['pendant', 'pearl', 'layered', 'mala', 'engagement', 'set'],
-    images: ['/images/cat-pendant-sets.svg', '/images/promo-collection.svg'],
+    images: [
+      'https://images.unsplash.com/photo-1599643477877-530eb83abc8e?auto=format&fit=crop&w=900&q=82',
+      'https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=900&q=82',
+    ],
     description:
       'Elegant pearl-accented pendant paired with understated matching studs presented in a storage pouch.',
   },
@@ -284,7 +321,11 @@ const SEED_PRODUCTS = [
     weight: '185 g (complete box)',
     occasion: 'Bridal Trousseau & Milestone Gifting',
     keywords: ['trousseau', 'bridal', 'box', 'combo', 'gift', 'necklace', 'set'],
-    images: ['/images/promo-collection.svg', '/images/hero-jewellery.svg', '/images/cat-bangles.svg'],
+    images: [
+      'https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=1200&q=82',
+      'https://images.unsplash.com/photo-1601121141461-9d6647bca1ed?auto=format&fit=crop&w=1400&q=82',
+      'https://images.unsplash.com/photo-1758995116383-f51775896add?auto=format&fit=crop&w=900&q=82',
+    ],
     description:
       'Gift-ready velvet keepsake box curated with a coordinated choker necklace, earrings, kada pair, and ring.',
   },
@@ -305,7 +346,10 @@ const SEED_PRODUCTS = [
     weight: '6 g (pair)',
     occasion: 'Everyday Wear & Small Gifting',
     keywords: ['studs', 'earrings', 'petite', 'minimal', 'daily', 'kurta'],
-    images: ['/images/cat-earrings.svg', '/images/cat-rings.svg'],
+    images: [
+      'https://images.unsplash.com/photo-1630019852942-f89202989a59?auto=format&fit=crop&w=900&q=82',
+      'https://images.unsplash.com/photo-1617038260897-41a1f14a8ca0?auto=format&fit=crop&w=900&q=82',
+    ],
     description:
       'Compact stud earrings styled with warm gold tones and subtle sparkle for kurtas and casual sarees.',
   },

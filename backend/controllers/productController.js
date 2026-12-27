@@ -2,12 +2,12 @@ import mongoose from 'mongoose';
 import Product from '../models/Product.js';
 
 const CATEGORY_META = {
-  earrings: { name: 'Earrings', subtitle: 'Jhumkas, Chandbalis & Studs', image: '/images/cat-earrings.svg' },
-  'necklace-sets': { name: 'Necklace Sets', subtitle: 'Chokers, Bridal & Temple Sets', image: '/images/cat-necklaces.svg' },
-  bangles: { name: 'Bangles', subtitle: 'Kadas & Festive Bangle Stacks', image: '/images/cat-bangles.svg' },
-  rings: { name: 'Rings', subtitle: 'Adjustable Kundan & Statement', image: '/images/cat-rings.svg' },
-  bracelets: { name: 'Bracelets', subtitle: 'Charm Links & Openable Cuffs', image: '/images/cat-bracelets.svg' },
-  'pendant-sets': { name: 'Pendant Sets', subtitle: 'Delicate Chains & Matching Studs', image: '/images/cat-pendant-sets.svg' },
+  earrings: { name: 'Earrings', subtitle: 'Jhumkas, Chandbalis & Studs', image: 'https://images.unsplash.com/photo-1617038260897-41a1f14a8ca0?auto=format&fit=crop&w=900&q=82' },
+  'necklace-sets': { name: 'Necklace Sets', subtitle: 'Chokers, Bridal & Temple Sets', image: 'https://images.unsplash.com/photo-1601121141461-9d6647bca1ed?auto=format&fit=crop&w=900&q=82' },
+  bangles: { name: 'Bangles', subtitle: 'Kadas & Festive Bangle Stacks', image: 'https://images.unsplash.com/photo-1758995116383-f51775896add?auto=format&fit=crop&w=900&q=82' },
+  rings: { name: 'Rings', subtitle: 'Adjustable Kundan & Statement', image: 'https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=900&q=82' },
+  bracelets: { name: 'Bracelets', subtitle: 'Charm Links & Openable Cuffs', image: 'https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&w=900&q=82' },
+  'pendant-sets': { name: 'Pendant Sets', subtitle: 'Delicate Chains & Matching Studs', image: 'https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=900&q=82' },
 };
 
 const escapeRegex = (str) => str.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
